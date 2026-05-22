@@ -1,0 +1,199 @@
+[gd_scene format=3 uid="uid://cs5jsu0vsamix"]
+
+[ext_resource type="Script" uid="uid://bp07j0g5ur8qj" path="res://main.gd" id="1_main_script"]
+
+[node name="Main" type="Control" unique_id=1004381332]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_main_script")
+
+[node name="Background" type="ColorRect" parent="." unique_id=1279022136]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.09, 0.09, 0.13, 1)
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=820615104]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 24
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 24
+theme_override_constants/margin_bottom = 20
+
+[node name="VBoxMain" type="VBoxContainer" parent="MarginContainer" unique_id=1427732135]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Titulo" type="Label" parent="MarginContainer/VBoxMain" unique_id=713073261]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.65, 0.1, 1)
+theme_override_font_sizes/font_size = 26
+text = "Buscador de Personagens Naruto"
+horizontal_alignment = 1
+
+[node name="Subtitulo" type="Label" parent="MarginContainer/VBoxMain" unique_id=811086258]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.7, 0.7, 0.75, 1)
+theme_override_font_sizes/font_size = 12
+text = "API: api-dattebayo.vercel.app"
+horizontal_alignment = 1
+
+[node name="Separador1" type="HSeparator" parent="MarginContainer/VBoxMain" unique_id=883774746]
+layout_mode = 2
+
+[node name="HBoxBusca" type="HBoxContainer" parent="MarginContainer/VBoxMain" unique_id=1661869057]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="LabelID" type="Label" parent="MarginContainer/VBoxMain/HBoxBusca" unique_id=1017164577]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.9, 0.9, 0.95, 1)
+theme_override_font_sizes/font_size = 14
+text = "ID do Personagem:"
+
+[node name="LineEditID" type="LineEdit" parent="MarginContainer/VBoxMain/HBoxBusca" unique_id=2046318316]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.95, 0.95, 1, 1)
+theme_override_font_sizes/font_size = 14
+placeholder_text = "Ex: 1, 2,3 ..."
+max_length = 6
+
+[node name="BotaoBuscar" type="Button" parent="MarginContainer/VBoxMain/HBoxBusca" unique_id=2069138894]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.1, 0.1, 0.12, 1)
+theme_override_colors/font_hover_color = Color(0.05, 0.05, 0.08, 1)
+theme_override_font_sizes/font_size = 14
+text = "Buscar"
+
+[node name="LabelStatus" type="Label" parent="MarginContainer/VBoxMain" unique_id=1232043897]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.6, 0.8, 1, 1)
+theme_override_font_sizes/font_size = 12
+text = "Digite um ID e clique em Buscar."
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="Separador2" type="HSeparator" parent="MarginContainer/VBoxMain" unique_id=1724785497]
+layout_mode = 2
+
+[node name="PanelResultado" type="PanelContainer" parent="MarginContainer/VBoxMain" unique_id=1436558807]
+visible = false
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="MarginResultado" type="MarginContainer" parent="MarginContainer/VBoxMain/PanelResultado" unique_id=1734712718]
+layout_mode = 2
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 12
+
+[node name="HBoxResultado" type="HBoxContainer" parent="MarginContainer/VBoxMain/PanelResultado/MarginResultado" unique_id=1822571018]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="VBoxInfo" type="VBoxContainer" parent="MarginContainer/VBoxMain/PanelResultado/MarginResultado/HBoxResultado" unique_id=1853173138]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 10
+
+[node name="HBoxID" type="HBoxContainer" parent="MarginContainer/VBoxMain/PanelResultado/MarginResultado/HBoxResultado/VBoxInfo" unique_id=604084503]
+layout_mode = 2
+
+[node name="RotuloID" type="Label" parent="MarginContainer/VBoxMain/PanelResultado/MarginResultado/HBoxResultado/VBoxInfo/HBoxID" unique_id=232769244]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.65, 0.1, 1)
+theme_override_font_sizes/font_size = 14
+text = "ID do Personagem:"
+
+[node name="ValorID" type="Label" parent="MarginContainer/VBoxMain/PanelResultado/MarginResultado/HBoxResultado/VBoxInfo/HBoxID" unique_id=1487397692]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.9, 0.9, 0.95, 1)
+theme_override_font_sizes/font_size = 14
+text = "-"
+
+[node name="HBoxNome" type="HBoxContainer" parent="MarginContainer/VBoxMain/PanelResultado/MarginResultado/HBoxResultado/VBoxInfo" unique_id=41297610]
+layout_mode = 2
+
+[node name="RotuloNome" type="Label" parent="MarginContainer/VBoxMain/PanelResultado/MarginResultado/HBoxResultado/VBoxInfo/HBoxNome" unique_id=1750755084]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.65, 0.1, 1)
+theme_override_font_sizes/font_size = 14
+text = "Nome:"
+
+[node name="ValorNome" type="Label" parent="MarginContainer/VBoxMain/PanelResultado/MarginResultado/HBoxResultado/VBoxInfo/HBoxNome" unique_id=638841308]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.9, 0.9, 0.95, 1)
+theme_override_font_sizes/font_size = 14
+text = "-"
+autowrap_mode = 3
+
+[node name="HBoxPai" type="HBoxContainer" parent="MarginContainer/VBoxMain/PanelResultado/MarginResultado/HBoxResultado/VBoxInfo" unique_id=144407033]
+layout_mode = 2
+
+[node name="RotuloPai" type="Label" parent="MarginContainer/VBoxMain/PanelResultado/MarginResultado/HBoxResultado/VBoxInfo/HBoxPai" unique_id=628942985]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.65, 0.1, 1)
+theme_override_font_sizes/font_size = 14
+text = "Pai:"
+
+[node name="ValorPai" type="Label" parent="MarginContainer/VBoxMain/PanelResultado/MarginResultado/HBoxResultado/VBoxInfo/HBoxPai" unique_id=1331770897]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.9, 0.9, 0.95, 1)
+theme_override_font_sizes/font_size = 14
+text = "-"
+autowrap_mode = 3
+
+[node name="HBoxMae" type="HBoxContainer" parent="MarginContainer/VBoxMain/PanelResultado/MarginResultado/HBoxResultado/VBoxInfo" unique_id=1928772416]
+layout_mode = 2
+
+[node name="RotuloMae" type="Label" parent="MarginContainer/VBoxMain/PanelResultado/MarginResultado/HBoxResultado/VBoxInfo/HBoxMae" unique_id=299751964]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.65, 0.1, 1)
+theme_override_font_sizes/font_size = 14
+text = "Mae:"
+
+[node name="ValorMae" type="Label" parent="MarginContainer/VBoxMain/PanelResultado/MarginResultado/HBoxResultado/VBoxInfo/HBoxMae" unique_id=1955698686]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.9, 0.9, 0.95, 1)
+theme_override_font_sizes/font_size = 14
+text = "-"
+autowrap_mode = 3
+
+[node name="Separador3" type="HSeparator" parent="MarginContainer/VBoxMain/PanelResultado/MarginResultado/HBoxResultado/VBoxInfo" unique_id=1816780971]
+layout_mode = 2
+
+[node name="RotuloJutsus" type="Label" parent="MarginContainer/VBoxMain/PanelResultado/MarginResultado/HBoxResultado/VBoxInfo" unique_id=1509895085]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.65, 0.1, 1)
+theme_override_font_sizes/font_size = 14
+text = "Jutsus:"
+
+[node name="ScrollContainer" type="ScrollContainer" parent="MarginContainer/VBoxMain/PanelResultado/MarginResultado/HBoxResultado/VBoxInfo" unique_id=1885320388]
+custom_minimum_size = Vector2(0, 150)
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="VBoxJutsus" type="VBoxContainer" parent="MarginContainer/VBoxMain/PanelResultado/MarginResultado/HBoxResultado/VBoxInfo/ScrollContainer" unique_id=1696000402]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 4
+
+[node name="HTTPRequest" type="HTTPRequest" parent="." unique_id=1572068997]
